@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: bold-thompson-b5af42d12b-srv
+  namespace: apps-release
+spec:
+  selector:
+    app: bold-thompson-b5af42d12b
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
